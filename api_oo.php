@@ -58,6 +58,7 @@ function listarCarros(): array {
 $acao = $_REQUEST['acao'] ?? '';
 $carroServico = new CarroServico($pdo);
 
+
 if ($_SERVER ['REQUEST_METHOD'] == 'POST' && $acao == 'criar') {
     $carroServico->criar($_POST);
     header('Location: index.php');
